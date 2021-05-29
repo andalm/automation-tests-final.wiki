@@ -15,3 +15,57 @@
 | ¿Qué debo hacer mejor? (IMPROVE) | ¿Por qué debo hacer más de esto? | ¿Qué acciones o compromisos me ayudarían a hacer más de esto?|
 | --- | --- |---|
 | Blancear mejor el trabajo | Porque me lleno de coasas y el trabajo me quita tiempo.  | Revisar bien mis responsabilidades laborales y en la otra materia. |
+
+### Reflexión Integrante [Juan Diego Alzate](https://github.com/juandial01)
+
+| ¿Qué debo dejar de hacer? (DROP)| ¿Por qué quiero dejar de hacerlo? | ¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?| 
+| -------|------| ------- |
+| | | |
+
+| ¿Qué debo empezar hacer? (ADD) | ¿Por qué debo empezar hacer esto? | ¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?|
+| --- | --- |---|
+| | | |
+
+|¿Qué debo seguir haciendo? (KEEP) | ¿Por qué quiero seguir haciéndolo?|¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?|
+| --- | --- |---|
+| | | |
+
+| ¿Qué debo hacer mejor? (IMPROVE) | ¿Por qué debo hacer más de esto? | ¿Qué acciones o compromisos me ayudarían a hacer más de esto?|
+| --- | --- |---|
+| | | |
+
+### Reflexión Integrante [Jael Rivera Oviedo](https://github.com/ja-rivera94)
+
+| ¿Qué debo dejar de hacer? (DROP)| ¿Por qué quiero dejar de hacerlo? | ¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?| 
+| -------|------| ------- |
+| | | |
+
+| ¿Qué debo empezar hacer? (ADD) | ¿Por qué debo empezar hacer esto? | ¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?|
+| --- | --- |---|
+| | | |
+
+|¿Qué debo seguir haciendo? (KEEP) | ¿Por qué quiero seguir haciéndolo?|¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?|
+| --- | --- |---|
+| | | |
+
+| ¿Qué debo hacer mejor? (IMPROVE) | ¿Por qué debo hacer más de esto? | ¿Qué acciones o compromisos me ayudarían a hacer más de esto?|
+| --- | --- |---|
+| | | |
+
+### Reflexión Integrante [Yesid Felipe Tombé](https://github.com/Yesidtombe)
+
+| ¿Qué debo dejar de hacer? (DROP)| ¿Por qué quiero dejar de hacerlo? | ¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?| 
+| -------|------| ------- |
+| | | |
+
+| ¿Qué debo empezar hacer? (ADD) | ¿Por qué debo empezar hacer esto? | ¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?|
+| --- | --- |---|
+| | | |
+
+|¿Qué debo seguir haciendo? (KEEP) | ¿Por qué quiero seguir haciéndolo?|¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?|
+| --- | --- |---|
+| | | |
+
+| ¿Qué debo hacer mejor? (IMPROVE) | ¿Por qué debo hacer más de esto? | ¿Qué acciones o compromisos me ayudarían a hacer más de esto?|
+| --- | --- |---|
+| | | |
